@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Master Application</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            color: #333;
+        }
+        /* Add more styles as needed */
+    </style>
+</head>
+<body>
+    <h1>Inventory Master</h1>
+    <div id="inventory-list">
+        <!-- Inventory items will be dynamically added here -->
+    </div>
+    
+    <script>
+        // JavaScript code for functionality
+        function addItem(name, quantity) {
+            const list = document.getElementById('inventory-list');
+            const item = document.createElement('div');
+            item.textContent = `${name}: ${quantity}`;
+            list.appendChild(item);
+        }
+
+        // Example usage:
+        addItem('Apples', 10);
+        addItem('Bananas', 20);
+        // Add more functionality as needed
+    </script>
+</body>
+</html>
